@@ -1,0 +1,32 @@
+[
+    {
+        "content": "<p>Pārsūtu Mateusz Konieczny <a href=\"https://discord.com/channels/1044933734329237585/1044933734970957836/1583139464622899360\">ziņu no Discord OSM-LV</a>.</p>\n<blockquote>\n<p>Thanks for all help with <a href=\"https://github.com/openstreetmap/id-tagging-schema/blob/main/CONTRIBUTING.md#translating\">translating iD tagging schema</a>!</p>\n<p>But there is certain problem: some distinct values got the same translation. This is triggering iD bug that can lead to <a href=\"https://github.com/openstreetmap/iD/issues/13404\">data silently changing itself in iD</a></p>\n<p>Handling of translations broken in such way should be fixed in iD/iD tagging schema so it does not trigger it, but translations also need to be fixed.</p>\n<p>It looks like following are affected (list in thread):<br>\nBoth <a href=\"https://wiki.openstreetmap.org/wiki/Tag:building=commercial\"><code>building=commercial</code></a> and <a href=\"https://wiki.openstreetmap.org/wiki/Tag:building=retail\"><code>building=retail</code></a> got label 'Komerciāla ēka'<br>\nBoth <a href=\"https://wiki.openstreetmap.org/wiki/Tag:craft=key_cutter\"><code>craft=key_cutter</code></a> and <a href=\"https://wiki.openstreetmap.org/wiki/Tag:craft=locksmith\"><code>craft=locksmith</code></a> got label 'Atslēdznieks'<br>\nBoth <a href=\"https://wiki.openstreetmap.org/wiki/Tag:shop=supermarket\"><code>shop=supermarket</code></a> and <a href=\"https://wiki.openstreetmap.org/wiki/Tag:shop=department_store\"><code>shop=department_store</code></a> got label 'Lielveikals'<br>\nBoth <a href=\"https://wiki.openstreetmap.org/wiki/Tag:shop=confectionery\"><code>shop=confectionery</code></a> and <a href=\"https://wiki.openstreetmap.org/wiki/Tag:shop=pastry\"><code>shop=pastry</code></a> got label 'Saldumu veikals'</p>\n<p>help in fixing those would be welcome! Note that I am not Latvian speaker so I will not make edit to translations by myself.</p>\n<p>And yes, differences here are often subtle and tricky and very hard to express. I am looking at <a href=\"https://wiki.openstreetmap.org/wiki/Tag:cuisine=noodle\"><code>cuisine=noodle</code></a> and <a href=\"https://wiki.openstreetmap.org/wiki/Tag:cuisine=pasta\"><code>cuisine=pasta</code></a> reported for Polish and I have zero good ideas.</p>\n</blockquote>\n<div class=\"message_embed\"><a class=\"message_embed_image\" href=\"https://discord.com/channels/1044933734329237585/1044933734970957836/1583139464622899360\" style=\"background-image: url(&quot;https://uploads.zulipusercontent.net/29a8c83fbc739f313cf0caf7112e41651b8deb75/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6173736574732f6f675f696d675f646973636f72645f686f6d652e706e67&quot;)\"></a><div class=\"data-container\"><div class=\"message_embed_title\"><a href=\"https://discord.com/channels/1044933734329237585/1044933734970957836/1583139464622899360\" title=\"Discord - Group Chat That’s All Fun &amp; Games\">Discord - Group Chat That’s All Fun &amp; Games</a></div><div class=\"message_embed_description\">Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.</div></div></div>",
+        "id": 651243405,
+        "sender_full_name": "Rinalds",
+        "timestamp": 1797525853
+    },
+    {
+        "content": "<p>Also he said:</p>\n<blockquote>\n<p>removing <a href=\"https://github.com/osmlab/osm-community-index/blob/7d45e0303d602a0c17a7d672e19db6c8f811a74a/resources/europe/latvia/lv-discord.json\">https://github.com/osmlab/osm-community-index/blob/7d45e0303d602a0c17a7d672e19db6c8f811a74a/resources/europe/latvia/lv-discord.json</a> or requesting its removal would make sense</p>\n</blockquote>\n<p>(because we don't use discord)</p>",
+        "id": 651244299,
+        "sender_full_name": "Rinalds",
+        "timestamp": 1797526024
+    },
+    {
+        "content": "<p>Yeah, we have way too many \"socials\".</p>",
+        "id": 651244712,
+        "sender_full_name": "HellMap",
+        "timestamp": 1797526077
+    },
+    {
+        "content": "<p>Hmm. retail - laikam \"Tirdzniecības ēka\". \"Atslēgu darbnīca\" veikalam vs \"Atslēdznieks\" profesija bet nu te ļoti smalki. \"Universālveikals\" laikam priekš ne tikai pārtikas lielveikala. pastry tad \"Konditoreja\" vai K. veikals.</p>",
+        "id": 651245863,
+        "sender_full_name": "HellMap",
+        "timestamp": 1797526226
+    },
+    {
+        "content": "<p>(Tikai man nav laika to labot tagad Transifexā.)</p>",
+        "id": 651246100,
+        "sender_full_name": "HellMap",
+        "timestamp": 1797526265
+    }
+]
